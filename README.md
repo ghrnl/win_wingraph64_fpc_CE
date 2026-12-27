@@ -1,6 +1,6 @@
 # Wingraph 64-bit for fpc/DelphiCE 
 
-This is a port of Stefan Berinde's Wingraph unit for fpc/Delphi7 to fpc/DelphiCE.  
+This is a port of Stefan Berinde's Wingraph unit for fpc/Delphi7 (32 bit) to fpc/DelphiCE (64 bit).  
 Original source is here: https://math.ubbcluj.ro/~sberinde/wingraph/
 
 Target OS: Windows (32/64 bits).
